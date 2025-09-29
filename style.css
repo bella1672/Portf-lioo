@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('URL-DA-SUA-IMAGEM');
+  background-size: cover; /* Ajusta para cobrir toda a tela */
+  background-position: center; /* Centraliza a imagem */
+  background-attachment: fixed; /* Faz a imagem não se mover ao rolar a página */
+  height: 100vh; /* Garante que ocupe toda a altura da tela */
+  width: 100%; /* Garante que ocupe toda a largura da tela */
+}
+
+img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Garante que a imagem ocupe toda a tela sem distorcer */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Evita barra lateral horizontal */
+}
+
+section {
+  height: 100vh;               /* Cada seção ocupa a tela inteira */
+  width: 100%;
+  background-size: cover;      /* Cobre toda a tela */
+  background-position: center; /* Centraliza a imagem */
+  background-attachment: fixed; /* Dá um efeito de "parallax leve" */
+}

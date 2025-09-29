@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Isabella</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-color: #E2C7E1;
+    }
+
+    .img1 {
+      background-image: url("MacBook Pro 16_ - 1 (2).png");
+    }
+
+    .img2 {
+      background-image: url("MacBook Pro 16_ - 3.png");
+    }
+
+    /* seção projetos */
+    .projects {
+      background-color: #E2C7E1;
+      padding: 120px 20px;
+      text-align: center;
+      min-height: 180vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    .projects h2 {
+      font-size: 9em; /* título ainda maior */
+      margin-bottom: 120px; /* afastado dos quadrados (4 linhas) */
+      color: #4B215F;
+    }
+
+    .projects-container {
+      background: white;
+      border-radius: 40px;
+      padding: 60px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 60px;
+      max-width: 2200px;
+      width: 100%;
+    }
+
+    .project-card {
+      background-color: #B66CBF;
+      border-radius: 35px;
+      padding: 20px;
+      color: white;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      text-decoration: none;
+      height: 600px;
+      font-size: 2em;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+
+    /* imagens padrão */
+    .project-card img {
+      max-width: 90%;
+      max-height: 70%;
+      border-radius: 20px;
+      margin-bottom: 25px;
+      object-fit: contain;
+      height: auto;
+      display: block;
+    }
+
+    /* nomes maiores */
+    .project-card span {
+      font-size: 2em;
+      text-align: center;
+    }
+
+    /* AUMENTO ESPECÍFICO (Pudim, Pet, Modish, Paulo, Candy) */
+    .project-card.pudim img,
+    .project-card.pet img,
+    .project-card.modish img,
+    .project-card.paulo img,
+    .project-card.candy img {
+      width: 95%;
+      max-width: 95%;
+      max-height: 86%;
+      height: auto;
+      margin-bottom: 18px;
+      object-fit: contain;
+      border-radius: 14px;
+    }
+
+    /* seção contatos */
+    .contacts {
+      background-color: #E2C7E1;
+      padding: 120px 20px;
+      text-align: center;
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .contacts h2 {
+      font-size: 6em;
+      margin-bottom: 60px;
+      color: #4B215F;
+    }
+
+    .contacts p {
+      font-size: 2.5em;
+      margin: 20px 0;
+      color: #4B215F;
+    }
+
+    /* rodapé */
+    footer {
+      background-color: #4B215F;
+      color: white;
+      text-align: center;
+      padding: 100px 0;
+      font-size: 3em;
+    }
+
+    /* responsividade */
+    @media (max-width: 1200px) {
+      .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .project-card.pudim img,
+      .project-card.pet img,
+      .project-card.modish img,
+      .project-card.paulo img,
+      .project-card.candy img {
+        width: 92%;
+        max-height: 72%;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .projects-container {
+        grid-template-columns: 1fr;
+      }
+
+      .project-card.pudim img,
+      .project-card.pet img,
+      .project-card.modish img,
+      .project-card.paulo img,
+      .project-card.candy img {
+        width: 88%;
+        max-height: 58%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="section img1"></div>
+  <div class="section img2"></div>
+
+  <!-- seção projetos -->
+  <section class="projects">
+    <h2>Meus Projetos</h2>
+    <div class="projects-container">
+      <a href="pudim/pudim.html" class="project-card pudim">
+        <img src="pudim.mania.png" alt="Pudim Mania">
+        <span>Pudim Mania</span>
+      </a>
+      <a href="#" class="project-card pet">
+        <img src="pet.love.png" alt="Pet Shop">
+        <span>Pet Shop</span>
+      </a>
+      <a href="https://www.figma.com/proto/nEc5KavrZTypdH1eEaW9oU/Untitled?node-id=14-106&p=f&t=W098K2ZU3QIBdEJw-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=14%3A106&show-proto-sidebar=1"
+        class="project-card modish">
+        <img src="modish.png" alt="Modish">
+        <span>Modish</span>
+      </a>
+      <a href="https://www.figma.com/proto/2fsISfNqRa5j7Y8V5a5Y6v/Untitled?node-id=0-111&p=f&t=zlRD2iBeCvYAxTTa-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A111&show-proto-sidebar=1"
+        class="project-card">
+        <img src="monalisa.jpg" alt="Monalisa">
+        <span>Monalisa</span>
+      </a>
+      <a href="https://www.figma.com/proto/XLyKLJcwQQ8Tkf7LHZH0jM/Untitled?node-id=1-2&p=f&t=Ha9fxfLHn572pwMR-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1"
+        class="project-card">
+        <img src="youtube.png" alt="Youtube">
+        <span>Youtube</span>
+      </a>
+      <a href="https://www.figma.com/proto/vS4PQGye0pFwBHJPBJxBDy/Quiz?node-id=59-2&p=f&t=cQPvpEQBpicEUsn7-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=59%3A2&show-proto-sidebar=1"
+        class="project-card paulo">
+        <img src="paulo.freire.png" alt="Paulo Freire">
+        <span>Paulo Freire</span>
+      </a>
+      <a href="strangerthings/index.html" class="project-card">
+        <img src="Stranger_Things.png" alt="Stranger Things">
+        <span>Stranger Things</span>
+      </a>
+      <a href="https://www.figma.com/proto/MGMhWdrTjBO7I4WvxRxTkA/Untitled?node-id=37-3&t=CTHx4MM3hXIWxYR6-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" class="project-card">
+        <img src="Desktop - 4.png" alt="Imaginação Criativa">
+        <span>Imaginação Criativa</span>
+      </a>
+      <a href="https://www.figma.com/proto/KOFdyhpOSs490BvtUPhPjm/Untitled?node-id=51-324&p=f&t=lIbXRP6AwoVHlm0Y-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=51%3A324&show-proto-sidebar=1"
+        class="project-card candy">
+        <img src="candy.caos.png" alt="Candy Caos">
+        <span>Candy Caos</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- seção contatos -->
+  <section class="contacts">
+    <h2>Contato</h2>
+    <p>Instagram: <a href="https://instagram.com/seuusuario" target="_blank">bellazs._8</a></p>
+  </section>
+
+  <!-- rodapé -->
+  <footer>
+    ✦ Portfólio 2025 ✦
+  </footer>
+</body>
+
+</html>
